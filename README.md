@@ -17,6 +17,7 @@ Rasat saati geldiğinde sinoptik, METAR, SPECI ve TAF rasatlarının Kardelen'e 
 - 📅 **Geçmiş tarama:** Seçilen günlerdeki tüm rasatları topluca denetler.
 - 🔎 **Ön kontrol:** Göndermeden önce rasat metnini yapıştırıp hata var mı diye bakmanızı sağlar.
 - 🖥 **Arka plan alarmı:** Tarayıcı kapalı ya da küçültülmüş olsa bile Windows sesi, tepsi bildirimi ve en üstte uyarı kutusu çıkarır.
+- 🌙 **Uçuş saati değişen meydanlar:** Her meydan için günlere göre farklı çalışma saati girilebilir; canlı izlemede "Bugün kapanış" ile o günün saati seçilir. Geçmiş taramada kapanış sonrası eksikler ayrı gösterilir.
 - 📋 **Görevler:** İstediğiniz saatler için kendi hatırlatmalarınızı kurabilirsiniz.
 
 <p align="center">
