@@ -44,7 +44,7 @@ GitHub'a erişilemiyorsa program hiçbir şey göstermez ve normal çalışır. 
 
 | Sürüm | Tarih | Not |
 |-------|-------|-----|
-| 1.0.0 | 11.12.2026 | İlk yayın |
+| 1.0.0 | 12.12.2026 | İlk yayın |
 
 ## Geliştirici
 
